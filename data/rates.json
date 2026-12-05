@@ -2,7 +2,7 @@
   "base": "USD",
   "source": "exchangerate-api-v6",
   "sourceUrl": "https://open.er-api.com/v6/latest/USD",
-  "fetchedAt": "2026-12-05T02:50:16.877Z",
+  "fetchedAt": "2026-12-05T14:38:20.758Z",
   "rates": {
     "USD": 1,
     "AED": 3.6725,
